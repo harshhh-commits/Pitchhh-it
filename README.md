@@ -2,7 +2,7 @@
 
 # Morrow — A Light for Deep Work ☼
 
-**Live Site:** https://github.io
+**Live Site:** https://harshhh-commits.github.io/Pitchhh-it/
 
 A minimal product landing page for **Morrow One** — a distraction-free desk light designed to match your daily work rhythm.
 
